@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="de" style=""><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>B&amp;B Cuts – Barbershop von Ben</title>
+<meta name="claude:search" content="Einseitige Website des Barbershops B&amp;B Cuts von Ben. Zeigt Preise für Schneiden &amp; Stylen, Bart und Massage und eine Terminbuchung mit freien Zeiten. Der Inhaber stellt Tage und Uhrzeiten selbst ein. Erinnert an eine Barber-Preistafel.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&amp;family=Source+Sans+3:wght@400;600&amp;display=swap">
+<style>
+:root{--bg:#eaf4f9;--fg:#0b3a5c;--acc:#1f7fb5;--card:#d3e7f2;--line:#0b3a5c33;--red:#1f7fb5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#072a40;--fg:#e6f3f9;--acc:#5fb8e6;--card:#0d3b57;--line:#e6f3f933;--red:#5fb8e6}}
+:root[data-theme="dark"]{--bg:#072a40;--fg:#e6f3f9;--acc:#5fb8e6;--card:#0d3b57;--line:#e6f3f933;--red:#5fb8e6}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1.05rem/1.55 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3,.brand{font-family:Oswald,Impact,"Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:12px;padding:18px 0}
+header svg{width:48px;height:48px}
+.brand{font-size:1.4rem;letter-spacing:.02em}
+.hero{display:grid;grid-template-columns:1fr 46px;gap:24px;padding:32px 0 48px}
+.hero h1{font-size:clamp(2.8rem,10vw,5.6rem)}
+.hero p{max-width:34ch;margin:18px 0 26px;font-size:1.2rem}
+.pole{border-radius:23px;border:2px solid var(--fg);background:repeating-linear-gradient(135deg,var(--acc) 0 14px,var(--bg) 14px 28px,var(--fg) 28px 42px,var(--bg) 42px 56px);background-size:100% 112px;animation:pole 3s linear infinite}
+@keyframes pole{to{background-position:0 112px}}
+@media (prefers-reduced-motion:reduce){.pole{animation:none}}
+.btn{display:inline-block;background:var(--fg);color:var(--bg);border:0;border-radius:4px;padding:13px 22px;font:600 1rem "Source Sans 3",sans-serif;text-decoration:none;cursor:pointer}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+section{padding:36px 0;border-top:2px solid var(--fg)}
+h2{font-size:2rem;margin-bottom:18px}
+.menu{list-style:none;margin:0;padding:0}
+.menu li{display:flex;align-items:baseline;gap:10px;padding:14px 0;font-size:1.25rem}
+.menu li::after{content:"";order:2;flex:1;border-bottom:2px dotted var(--line)}
+.menu b{order:3;font-family:Oswald,sans-serif;font-size:1.6rem;color:var(--acc)}
+.menu span{order:1}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}
+.chip{background:var(--card);color:var(--fg);border:2px solid var(--line);border-radius:4px;padding:9px 14px;font:600 .95rem "Source Sans 3",sans-serif;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.chip:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.chip.blocked{outline:2px dashed var(--red)}
+label{display:block;font-weight:600;margin-top:14px}
+input,select{width:100%;max-width:340px;padding:10px;border:2px solid var(--line);border-radius:4px;background:var(--card);color:var(--fg);font:inherit}
+.note{font-size:.9rem;opacity:.8}
+.own{background:var(--card);padding:20px;border-radius:6px}
+.own .d{display:grid;grid-template-columns:70px 1fr 1fr;gap:8px;align-items:center;margin:6px 0;max-width:420px}
+.own .d input[type=checkbox]{width:auto}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;max-width:420px;margin-bottom:14px}.cal .chip{padding:9px 0;text-align:center}.cw{text-align:center;font-weight:600;font-size:.85rem}.chip.has{border-color:var(--acc);box-shadow:inset 0 -4px 0 var(--acc)}
+footer{padding:28px 0 40px;border-top:2px solid var(--fg);font-size:.95rem}
+</style>
+<style>artifact-sync,artifact-local{display:contents}</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="3"></circle><circle cx="32" cy="32" r="23" fill="none" stroke="currentColor" stroke-width="1.2"></circle><text x="32" y="34" text-anchor="middle" font-family="Oswald,Impact,sans-serif" font-weight="700" font-size="18" fill="currentColor">B&amp;B</text><path d="M15 38.5h34" stroke="currentColor" stroke-width="1.5"></path><text x="33" y="49" text-anchor="middle" font-family="Oswald,Impact,sans-serif" font-weight="500" font-size="9" letter-spacing="3" fill="currentColor">CUTS</text></symbol></svg>
+<div class="wrap">
+<header><svg role="img" aria-label="Logo B&amp;B Cuts"><use href="#logo"></use></svg><span class="brand">B&amp;B Cuts</span></header>
+<div class="hero">
+<div><h1>Sauber geschnitten.</h1><p>Schneiden &amp; Stylen, Bart und Massage bei Ben. Wähle deine Zeit und komm vorbei.</p><a class="btn" href="#termin">Termin buchen</a></div>
+<div class="pole" aria-hidden="true"></div>
+</div>
+<section id="preise"><h2>Preise</h2>
+<ul class="menu"><li><span>Schneiden &amp; Stylen</span><b>10 CHF</b></li><li><span>Schneiden &amp; Stylen mit Bart</span><b>15 CHF</b></li><li><span>Schneiden &amp; Stylen mit Bart und Massage</span><b>20 CHF</b></li></ul></section>
+<section id="termin"><h2>Termin buchen</h2><div id="bookBox"></div></section>
+<section id="ownBox" hidden=""><h2>Inhaber-Bereich</h2><div id="own"></div></section>
+<footer><b>B&amp;B Cuts</b> · Ben · Adresse folgt · <span id="ph"></span> · <a href="#" id="adm">Inhaber</a></footer>
+</div>
+<script type="application/json" id="cfg">{"phone": "41764140135", "step": 60, "dates": {}}</script>
+<script>
+const cfg=JSON.parse(document.getElementById("cfg").textContent);
+const SV=[["Schneiden & Stylen",10],["Schneiden & Stylen mit Bart",15],["Schneiden & Stylen mit Bart und Massage",20]];
+const DN=["So","Mo","Di","Mi","Do","Fr","Sa"],MN=["Jan","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"];
+const $=s=>document.querySelector(s);
+let sel={s:0,d:null,t:null},owner=false,isOwn=false;
+const p2=n=>String(n).padStart(2,"0");
+const key=d=>d.getFullYear()+"-"+p2(d.getMonth()+1)+"-"+p2(d.getDate());
+const toM=t=>{const a=t.split(":");return +a[0]*60+ +a[1]};
+cfg.dates=cfg.dates||{};
+const MF=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+function taken(){try{return JSON.parse(localStorage.getItem("bbtaken")||"[]")}catch(e){return[]}}
+function addTaken(k){try{const a=taken();a.push(k);localStorage.setItem("bbtaken",JSON.stringify(a))}catch(e){}}
+function slots(d){const k=key(d),n=new Date(),nm=n.getHours()*60+n.getMinutes(),t=k===key(n);return(cfg.dates[k]||[]).filter(x=>!t||toM(x)>nm).slice().sort()}
+function free(d){const tk=taken(),k=key(d);return slots(d).filter(t=>tk.indexOf(k+" "+t)<0)}
+function days(){const o=[],n=new Date();for(let i=0;i<180;i++){const d=new Date(n.getFullYear(),n.getMonth(),n.getDate()+i);if(free(d).length)o.push(d)}return o}
+function el(t,c,x,a){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;for(const k in(a||{}))e.setAttribute(k,a[k]);return e}
+function chip(txt,on,fn,dis){const b=el("button","chip",txt,{type:"button","aria-pressed":on?"true":"false"});b.disabled=!!dis;b.onclick=fn;return b}
+function render(){
+const box=$("#bookBox");box.replaceChildren();
+box.append(el("label",null,"Leistung"));
+const r1=el("div","row");SV.forEach((s,i)=>r1.append(chip(s[0]+" · "+s[1]+" CHF",sel.s===i,()=>{sel.s=i;render()})));box.append(r1);
+box.append(el("label",null,"Tag"));
+const ds=days(),r2=el("div","row");
+if(!ds.length)box.append(el("p","note","Aktuell sind keine Termine frei. Schau bald wieder vorbei."));
+ds.forEach(d=>r2.append(chip(DN[d.getDay()]+" "+d.getDate()+". "+MN[d.getMonth()],sel.d===key(d),()=>{sel.d=key(d);sel.t=null;render()})));box.append(r2);
+if(sel.d){const sl=free(new Date(sel.d+"T12:00:00"));box.append(el("label",null,"Uhrzeit"));
+const r3=el("div","row");sl.forEach(t=>r3.append(chip(t,sel.t===t,()=>{sel.t=t;render()})));box.append(r3)}
+if(sel.t){
+box.append(el("label",null,"Dein Name"));const n=el("input",null,null,{id:"nm",autocomplete:"name"});box.append(n);
+const a=el("a","btn","Per WhatsApp anfragen",{href:"#",id:"go",target:"_blank",rel:"noopener"});a.style.marginTop="18px";box.append(a);
+box.append(el("p","note","Deine Anfrage geht direkt an Ben. Der Termin ist bestätigt, sobald er antwortet."));
+const upd=()=>{const t="Hallo Ben, ich möchte einen Termin: "+SV[sel.s][0]+" ("+SV[sel.s][1]+" CHF), am "+sel.d.split("-").reverse().join(".")+" um "+sel.t+" Uhr. Name: "+n.value;a.href="https://wa.me/"+cfg.phone+"?text="+encodeURIComponent(t)};
+n.oninput=upd;upd();
+a.onclick=()=>{addTaken(sel.d+" "+sel.t);setTimeout(()=>{sel.t=null;render()},300)}}
+$("#ph").textContent="WhatsApp +"+cfg.phone}
+function ownerUI(){
+const o=$("#own");o.className="own";const now=new Date(),oc={y:now.getFullYear(),m:now.getMonth(),d:null};
+const wrap=el("div");
+const times=()=>{const a=[];for(let m=360;m<=1320-cfg.step+1;m+=cfg.step)a.push(p2(Math.floor(m/60))+":"+p2(m%60));return a};
+const draw=()=>{wrap.replaceChildren();
+const hd=el("div","row");hd.style.alignItems="center";
+const pv=chip("‹",false,()=>{oc.m--;if(oc.m<0){oc.m=11;oc.y--}draw()});pv.setAttribute("aria-label","Vorheriger Monat");
+const nx=chip("›",false,()=>{oc.m++;if(oc.m>11){oc.m=0;oc.y++}draw()});nx.setAttribute("aria-label","Nächster Monat");
+hd.append(pv,el("b",null,MF[oc.m]+" "+oc.y),nx);wrap.append(hd);
+const g=el("div","cal");["Mo","Di","Mi","Do","Fr","Sa","So"].forEach(x=>g.append(el("div","cw",x)));
+const off=(new Date(oc.y,oc.m,1).getDay()+6)%7,nd=new Date(oc.y,oc.m+1,0).getDate();
+for(let i=0;i<off;i++)g.append(el("div"));
+for(let i=1;i<=nd;i++){const k=oc.y+"-"+p2(oc.m+1)+"-"+p2(i),b=chip(String(i),oc.d===k,()=>{oc.d=k;draw()});if((cfg.dates[k]||[]).length)b.classList.add("has");g.append(b)}
+wrap.append(g);
+if(oc.d){const k=oc.d,set=()=>cfg.dates[k]||[];
+wrap.append(el("label",null,"Freie Zeiten am "+k.split("-").reverse().join(".")));
+const r=el("div","row");times().forEach(t=>r.append(chip(t,set().indexOf(t)>=0,()=>{const a=set().slice(),i=a.indexOf(t);i<0?a.push(t):a.splice(i,1);a.sort();if(a.length)cfg.dates[k]=a;else delete cfg.dates[k];draw()})));wrap.append(r);
+const r2=el("div","row");
+r2.append(chip("Zeiten 09:00 bis 18:00",false,()=>{cfg.dates[k]=times().filter(t=>t>="09:00"&&t<"18:00");draw()}),chip("Tag leeren",false,()=>{delete cfg.dates[k];draw()}));wrap.append(r2)}};
+draw();
+o.append(el("p","note","Wähle einen Tag im Kalender und tippe die Uhrzeiten an, an denen du Zeit hast. Tage mit Zeiten sind unterstrichen. Eine gebuchte Zeit entfernst du, indem du sie antippst. Danach lädst du unten die neue index.html herunter und ersetzt damit die alte auf deinem Webspace."),wrap);
+o.append(el("label",null,"Dauer pro Termin (Minuten)"));
+const st=el("select");[15,20,30,45,60].forEach(v=>{const op=el("option",null,v);op.value=v;if(v===cfg.step)op.selected=true;st.append(op)});st.onchange=()=>{cfg.step=+st.value;draw()};o.append(st);
+o.append(el("label",null,"WhatsApp-Nummer (ohne + und 00, z. B. 41791234567)"));
+const ph=el("input",null,null,{type:"tel",value:cfg.phone});ph.onchange=()=>cfg.phone=ph.value.replace(/\D/g,"");o.append(ph);
+const sv=el("button","btn","Neue index.html herunterladen");sv.style.marginTop="18px";const msg=el("p","note","");
+sv.onclick=()=>{try{
+Object.keys(cfg.dates).forEach(k=>{if(k<key(new Date()))delete cfg.dates[k]});
+const c=document.documentElement.cloneNode(true);
+["#bookBox","#own"].forEach(s=>c.querySelector(s).replaceChildren());
+c.querySelector("#own").removeAttribute("class");c.querySelector("#ownBox").setAttribute("hidden","");c.querySelector("#ph").textContent="";
+c.querySelector("#cfg").textContent=JSON.stringify(cfg).replace(/</g,"\\u003c");
+const bl=new Blob(["<!doctype html>\n"+c.outerHTML],{type:"text/html"}),l=document.createElement("a");l.href=URL.createObjectURL(bl);l.download="index.html";document.body.append(l);l.click();l.remove();msg.textContent="Datei heruntergeladen. Lade sie auf deinen Webspace hoch und ersetze die alte index.html."}catch(e){msg.textContent="Fehler: "+(e&&e.message||e)}};
+o.append(sv,msg)}
+render();
+function run(){
+if(isOwn){$("#ownBox").hidden=false;
+const H="75788fa604a70e1fab878193081eaa03ddc14016c6caaaa96f27d4d3372a030a",o=$("#own");o.className="own";
+const u=el("input",null,null,{autocomplete:"username"}),p=el("input",null,null,{type:"password",autocomplete:"current-password"}),m=el("p","note",""),b=el("button","btn","Anmelden");b.style.marginTop="18px";
+const sha=async s=>[...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s)))].map(x=>x.toString(16).padStart(2,"0")).join("");
+const go=async()=>{if(await sha("bbcuts|"+u.value.trim()+"|"+p.value)===H){owner=true;o.replaceChildren();ownerUI();render()}else m.textContent="Benutzername oder Passwort stimmt nicht."};
+b.onclick=go;p.onkeydown=e=>{if(e.key==="Enter")go()};
+o.append(el("label",null,"Benutzername"),u,el("label",null,"Passwort"),p,b,m);$("#ownBox").scrollIntoView()}
+}
+$("#adm").onclick=e=>{e.preventDefault();isOwn=true;run()};
+</script>
+
+
+</body></html>
